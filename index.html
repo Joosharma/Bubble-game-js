@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BubbleGame</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <!-- watch out i have write it again whenever i start vs code in terminal -->
+    <!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+    <!-- organise classes like this 
+     layout-> spacing-> typograpgy-> colors-> effects->others-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="bg-purple-400">
+    <!-- bubble game -->
+    <section class="game">
+        <div class="container mx-auto px-10 py-20 ">
+            <!-- game-header -->
+            <div class="bg-purple-600 py-6 rounded-lg  flex justify-center max-sm:gap-8 sm:gap-10 md:gap-15 lg:gap-20">
+                <!-- hit -->
+                <div class="hit flex gap-3">
+                    <p class="text-white font-medium text-lg">Hit</p>
+                    <span class="hitval px-3 py-1 rounded-lg bg-white font-bold text-purple-900">7</span>
+                </div>
+                <!-- timer -->
+                <div class="Timer flex gap-3">
+                    <p class="text-white font-medium text-lg">Timer</p>
+                    <span class="timeval px-3 py-1 rounded-lg bg-white font-bold text-purple-900">60</span>
+                </div>
+                <!-- score -->
+                <div class="Score flex gap-3">
+                    <p class="text-white font-medium text-lg">Score</p>
+                    <span class="scoreval px-3 py-1 rounded-lg bg-white font-bold text-purple-900">00</span>
+                </div>
+            </div>
+            <!-- game body -->
+            <div class="game_body bg-white py-10 px-6 flex flex-wrap justify-center gap-5 rounded-lg">
+                <!-- bubble one -->
+                <!-- <div class="px-5 py-3 bg-purple-600 rounded-[50%] hover:bg-purple-900 cursor-pointer"><span class="text-white font-bold text-xl">5</span></div> -->
+                 
+                   
+
+            </div>
+
+
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+
+</html>
